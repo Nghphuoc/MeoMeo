@@ -1,0 +1,36 @@
+{
+    "name": "Meo Meo Extension",
+    "version": "1.0",
+    "manifest_version": 3,
+    "description": "Extension for Meo Meo website",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "cookies",
+        "clipboardWrite",
+        "storage"
+    ],
+    "host_permissions": ["<all_urls>"],
+    "icons": {
+        "16": "images/meo.png",
+        "48": "images/meo.png"
+    },
+    "action": {
+        "default_icon": {
+            "19": "images/meo.png",
+            "38": "images/meo.png"
+        },
+        "default_title": "Meo Run",
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "scripts/background.js",
+        "type": "module"
+    },
+    "web_accessible_resources": [
+    {
+      "resources": ["images/meo.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
